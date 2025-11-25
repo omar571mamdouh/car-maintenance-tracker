@@ -26,10 +26,11 @@ Car Maintenance Tracker allows you to manage cars and their maintenance operatio
 
 ### Login / Registration
 ![Login Page](assets/screenshots/login.png)
+![Register Page](assets/screenshots/register.png)
 *User authentication using Laravel Sanctum*
 
 ### Information Page
-![Information Page](assets/screenshots/information.png)
+![Information Page](assets/screenshots/aboutpage.png)
 *General project information*
 
 ### Dashboard
@@ -37,19 +38,27 @@ Car Maintenance Tracker allows you to manage cars and their maintenance operatio
 *Shows costs, car operations, and maintenance details for each service type*
 
 ### Cars Page
-![Cars Page](assets/screenshots/cars.png)
-*Displays all cars; allows adding or editing car information*
+![Cars Page](assets/screenshots/carspage.png)
+*Displays all cars*
+
+### AddCars Page
+![Cars Page](assets/screenshots/addcar.png)
+*allows adding car information*
+
+### EditCars Page
+![Cars Page](assets/screenshots/editcar.png)
+*allows editing car information*
 
 ### Service Types Page
-![Service Types](assets/screenshots/service-types.png)
+![Service Types](assets/screenshots/maintenancetype.png)
 *Displays all available maintenance types*
 
 ### Records Page
-![Records Page](assets/screenshots/records.png)
+![Records Page](assets/screenshots/maintenancerecords.png)
 *Shows all maintenance records; add, edit, delete operations available*
 
 ### Upcoming Maintenance Page
-![Upcoming Maintenance](assets/screenshots/upcoming-maintenance.png)
+![Upcoming Maintenance](assets/screenshots/upcomingmaintenance.png)
 *Displays scheduled maintenance tasks that are upcoming*
 
 ### Profile Page
@@ -65,13 +74,13 @@ Car Maintenance Tracker allows you to manage cars and their maintenance operatio
 ## ⚙️ Technologies Used
 
 - **Backend**: Laravel, Sanctum, MySQL  
-- **Frontend**: Angular, HTML, CSS, Tailwind/Bootstrap  
+- **Frontend**: Angular, HTML, CSS, Tailwind  
 - **Payment**: Paymob Integration  
 - **API Communication**: RESTful API
 
 ---
 
-## 🚀 How to Run the Project
+##  How to Run the Project ? 
 
 ### Backend
 ```bash
